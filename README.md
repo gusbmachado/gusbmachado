@@ -1,6 +1,6 @@
 # Hi, I'm Gustavo Machado 👋
 
-<img align="right" width="170" alt="Gustavo Machado" src="./profile-avatar.png" />
+<img align="right" width="170" alt="Gustavo Machado" src="./assets/profile-avatar.png" />
 
 **Computer Engineer · Software Engineer**
 
