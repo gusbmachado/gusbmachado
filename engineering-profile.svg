@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering Profile</title>
+  <desc id="desc">Software engineering: web and mobile applications, real-time systems, embedded integration. Applied research: edge AI, computer vision, cyber-physical systems.</desc>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="5" fill="#ffffff" stroke="#dedede"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="22" y="29" font-size="18" font-weight="700" fill="#24292f">Engineering Profile</text>
+    <text x="22" y="48" font-size="11.5" fill="#57606a">Software–hardware integration and intelligent systems</text>
+    <path d="M22 60H473 M247.5 73V145 M22 155H473" stroke="#e7e7e7"/>
+    <g font-size="10" font-weight="700" letter-spacing="1" fill="#a95c00">
+      <text x="22" y="80">SOFTWARE ENGINEERING</text>
+      <text x="264" y="80">APPLIED RESEARCH</text>
+    </g>
+    <g font-size="12" fill="#24292f">
+      <text x="22" y="101">Web and mobile applications</text>
+      <text x="22" y="120">IoT and real-time systems</text>
+      <text x="22" y="139">Embedded integration</text>
+      <text x="264" y="101">Edge AI</text>
+      <text x="264" y="120">Computer vision</text>
+      <text x="264" y="139">Cyber-physical systems</text>
+    </g>
+    <text x="247.5" y="177" text-anchor="middle" font-size="11.5" fill="#57606a">Broadcast · Telecommunications · Media streaming</text>
+  </g>
+</svg>
